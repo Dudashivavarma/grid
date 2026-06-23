@@ -47,6 +47,8 @@ gsap.from('.part3>h1',{
 gsap.from('.part4>*',{
     opacity:0,
     duration:2,
+    x:300,
+    y:300,
     delay:2,
     rotate:360,
     repeat:-1,
