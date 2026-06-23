@@ -1,0 +1,54 @@
+gsap.from('.nav>*',{
+    x:40,
+    y:40,
+    opacity:0,
+    delay:2,
+    duration:2,
+    stagger:1.5,
+    repeat:-1,
+    scrollTrigger:'.nav>*'
+})
+
+gsap.from('.part2>h1',{
+    opacity:0,
+    duration:2,
+    delay:1,
+    scale:0.2,
+    repeat:-1,
+    scrollTrigger:'.part2>h1'
+})
+gsap.from('.part2>h2',{
+    opacity:0,
+    duration:2,
+    delay:1,
+    scale:0.2,
+    repeat:-1,
+    scrollTrigger:'.part2>h2'
+})
+
+gsap.from('.part3>h2',{
+    opacity:0,
+    duration:2,
+    delay:1,
+    x:300,
+    repeat:-1,
+    scrollTrigger:'.part3>h2'
+
+})
+gsap.from('.part3>h1',{
+    opacity:0,
+    duration:2,
+    delay:1,
+    x:-300,
+    repeat:-1,
+    scrollTrigger:'.part3>h1'
+
+})
+gsap.from('.part4>*',{
+    opacity:0,
+    duration:2,
+    delay:2,
+    rotate:360,
+    repeat:-1,
+    scrollTrigger:'.part4>*'
+})
